@@ -1,0 +1,25 @@
+http://tax-advisor-env.eba-qmrwdhf3.eu-north-1.elasticbeanstalk.com/chatbot/
+
+
+post json
+
+{
+  "session_id": "12345",
+  "user_input": "Convert the last output in urdu?",
+  "previous_messages": [
+    {
+    "user_message": "Hi",
+    "ai_message": "Hello! I hope you're having a great day. How can I assist you with your tax questions today?"
+    },
+    {
+    "user_message": "How can save Taxable Income?",
+    "ai_message": "There are several strategies you can consider to save on taxable income. One effective approach is to maximize contributions to retirement accounts like a 401(k) or an IRA, as these contributions can reduce your taxable income. Additionally, taking advantage of tax deductions and credits, such as those for education expenses or energy-efficient home improvements, can also help lower your taxable income. It's also beneficial to consider tax-efficient investments and to keep track of any potential deductions related to business expenses if you're self-employed. Feel free to ask further tax-related questions."
+    }
+  ]
+  
+}
+
+
+http://tax-advisor-env.eba-qmrwdhf3.eu-north-1.elasticbeanstalk.com/process_pdf/
+
+posting json delivered by frontend dev

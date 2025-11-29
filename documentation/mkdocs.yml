@@ -1,0 +1,55 @@
+site_name: B-Master AI Documentation
+site_url: https://bmaster-docs.example.com
+site_description: Comprehensive AI documentation for B-Master, focusing on leveraging AI to analyze and document GitHub repositories.
+site_author: Huzaifa Tahir
+repo_url: https://github.com/huzaifa-fabtechsol/B-Master-AI.git
+repo_name: B-Master
+edit_uri: edit/main/docs/
+
+# Theme configuration
+theme:
+  name: material
+  features:
+    - search.highlight
+    - search.share
+    - search.suggest
+    - content.code.copy
+    - content.code.annotate
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue grey
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  icon:
+    repo: fontawesome/brands/github
+  language: en
+
+# Plugins
+plugins:
+  - search:
+      separator: '[\s\-\.]+'
+      lang: en
+  - mkdocstrings:
+      default_handler: python
+      handlers:
+        python:
+          setup_commands:
+            - import sys
+            - sys.path.append("src")
+          selection:
+            inherited_members: true
+# Copyright
+copyright: Copyright &copy; 2024 FabTechSol. All rights reserved.

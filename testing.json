@@ -1,0 +1,200 @@
+{
+    "title": "Product Form",
+    "logoPosition": "right",
+    "pages": [
+      {
+        "name": "page1",
+        "elements": [
+          {
+            "type": "text",
+            "name": "Product Name"
+          },
+          {
+            "type": "comment",
+            "name": "question2",
+            "title": "Product Description"
+          },
+          {
+            "type": "dropdown",
+            "name": "question3",
+            "title": "Product Category",
+            "choices": [
+              {
+                "value": "mobile_number",
+                "text": "Mobile Phones"
+              },
+              {
+                "value": "eletronics",
+                "text": "Electronics"
+              },
+              {
+                "value": "footwear",
+                "text": "Footwear"
+              },
+              {
+                "value": "computers",
+                "text": "Computers"
+              },
+              {
+                "value": "wearable_tech",
+                "text": "Wearable Tech"
+              },
+              "Audio",
+              {
+                "value": "office_equipment",
+                "text": "Office Equipment"
+              },
+              {
+                "value": "accessories",
+                "text": "Accessories"
+              }
+            ]
+          },
+          {
+            "type": "dropdown",
+            "name": "question4",
+            "title": "Subcategory",
+            "choices": [
+              {
+                "value": "Item 1",
+                "text": "Smartphones"
+              },
+              {
+                "value": "Item 2",
+                "text": "Televisions"
+              },
+              {
+                "value": "Item 3",
+                "text": "Running Shoes"
+              },
+              {
+                "value": "Item 4",
+                "text": "Laptops"
+              },
+              {
+                "value": "Item 5",
+                "text": "Headphones"
+              },
+              {
+                "value": "Item 6",
+                "text": "Smartwatches"
+              },
+              {
+                "value": "Item 7",
+                "text": "Computer Peripherals"
+              },
+              {
+                "value": "Item 8",
+                "text": "Sports Shoes"
+              },
+              {
+                "value": "Item 9",
+                "text": "Bluetooth Speakers"
+              },
+              {
+                "value": "Item 10",
+                "text": "Printers"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "name": "question5",
+            "title": "Price",
+            "inputType": "number"
+          },
+          {
+            "type": "text",
+            "name": "question6",
+            "title": "Discount",
+            "inputType": "number"
+          },
+          {
+            "type": "text",
+            "name": "question7",
+            "title": "Final Price",
+            "inputType": "number"
+          },
+          {
+            "type": "text",
+            "name": "question8",
+            "title": "Stock",
+            "inputType": "number"
+          },
+          {
+            "type": "text",
+            "name": "question9",
+            "title": "SKU"
+          },
+          {
+            "type": "text",
+            "name": "question10",
+            "title": "Color Options"
+          },
+          {
+            "type": "text",
+            "name": "question11",
+            "title": "Size Options\n"
+          },
+          {
+            "type": "text",
+            "name": "question12",
+            "title": "Brand"
+          },
+          {
+            "type": "text",
+            "name": "question13",
+            "title": "Warranty"
+          },
+          {
+            "type": "dropdown",
+            "name": "question14",
+            "title": "Status",
+            "choices": [
+              {
+                "value": "Item 1",
+                "text": "Active"
+              },
+              "Item 2",
+              "Item 3"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+
+  {
+    2,
+      "Product Name": "Apple iPhone 15 Pro Max",
+      "question2": "Flagship iPhone with A17 chip, titanium frame, and advanced camera system.\t",
+      "question3": "mobile_number",
+      "question4": "Item 1",
+      "question5": 1299,
+      "question6": 10,
+      "question7": 1169,
+      "question8": 50,
+      "question9": "IP15PM-BLK-256",
+      "question10": "Black, White, Blue",
+      "question11": "256GB, 512GB, 1TB",
+      "question12": "Apple",
+      "question13": "1 Year\t",
+      "question14": "Item 1"
+  },
+  {
+    3,
+    "Product Name": "Apple iPhone 14 Pro Max",
+    "question2": "Flagship iPhone with A17 chip, titanium frame, and advanced camera system.\t",
+    "question3": "mobile_number",
+    "question4": "Item 1",
+    "question5": 1299,
+    "question6": 10,
+    "question7": 1169,
+    "question8": 50,
+    "question9": "IP15PM-BLK-256",
+    "question10": "Black, White, Blue",
+    "question11": "256GB, 512GB, 1TB",
+    "question12": "Apple",
+    "question13": "1 Year\t",
+    "question14": "Item 1"
+},

@@ -1,0 +1,122 @@
+[
+    {
+        "doctor_name": "Alice Johnson",
+        "doctor_email": "alice.johnson@example.com",
+        "doctor_address": "123 Medical Ave, San Francisco, CA",
+        "doctor_description": "Cardiologist specializing in heart disease and preventive care.",
+        "category": "Cardiology",
+        "doctor_role": "Cardiologist"
+    },
+    {
+        "doctor_name": "Bob Smith",
+        "doctor_email": "bob.smith@example.com",
+        "doctor_address": "456 Health St, New York, NY",
+        "doctor_description": "Dermatologist with expertise in skin care and cosmetic procedures.",
+        "category": "Dermatology",
+        "doctor_role": "Dermatologist"
+    },
+    {
+        "doctor_name": "Charlie Davis",
+        "doctor_email": "charlie.davis@example.com",
+        "doctor_address": "789 Surgery Blvd, Austin, TX",
+        "doctor_description": "General Surgeon with experience in minimally invasive procedures.",
+        "category": "General Surgery",
+        "doctor_role": "General Surgeon"
+    },
+    {
+        "doctor_name": "Diana Martinez",
+        "doctor_email": "diana.martinez@example.com",
+        "doctor_address": "101 Pediatrics Rd, Seattle, WA",
+        "doctor_description": "Pediatrician specializing in child healthcare and immunization.",
+        "category": "Pediatrics",
+        "doctor_role": "Pediatrician"
+    },
+    {
+        "doctor_name": "Ethan Walker",
+        "doctor_email": "ethan.walker@example.com",
+        "doctor_address": "202 Neuro Ln, Denver, CO",
+        "doctor_description": "Neurologist focusing on brain and nervous system disorders.",
+        "category": "Neurology",
+        "doctor_role": "Neurologist"
+    },
+    {
+        "doctor_name": "Fiona Carter",
+        "doctor_email": "fiona.carter@example.com",
+        "doctor_address": "303 Endocrine St, Miami, FL",
+        "doctor_description": "Endocrinologist specializing in diabetes and hormonal disorders.",
+        "category": "Endocrinology",
+        "doctor_role": "Endocrinologist"
+    },
+    {
+        "doctor_name": "George Anderson",
+        "doctor_email": "george.anderson@example.com",
+        "doctor_address": "404 Oncology Ave, Boston, MA",
+        "doctor_description": "Oncologist specializing in cancer treatment and research.",
+        "category": "Oncology",
+        "doctor_role": "Oncologist"
+    },
+    {
+        "doctor_name": "Hannah Lee",
+        "doctor_email": "hannah.lee@example.com",
+        "doctor_address": "505 Psychiatry Valley, San Diego, CA",
+        "doctor_description": "Psychiatrist focusing on mental health and therapy.",
+        "category": "Psychiatry",
+        "doctor_role": "Psychiatrist"
+    },
+    {
+        "doctor_name": "Ian Thompson",
+        "doctor_email": "ian.thompson@example.com",
+        "doctor_address": "606 Orthopedic Cir, Dallas, TX",
+        "doctor_description": "Orthopedic Surgeon specializing in sports injuries and joint replacement.",
+        "category": "Orthopedics",
+        "doctor_role": "Orthopedic Surgeon"
+    },
+    {
+        "doctor_name": "Jessica Rivera",
+        "doctor_email": "jessica.rivera@example.com",
+        "doctor_address": "707 Eye Care Park, Silicon Valley, CA",
+        "doctor_description": "Ophthalmologist specializing in vision care and laser surgery.",
+        "category": "Ophthalmology",
+        "doctor_role": "Ophthalmologist"
+    },
+    {
+        "doctor_name": "Kevin Rogers",
+        "doctor_email": "kevin.rogers@example.com",
+        "doctor_address": "808 Pulmonary Ln, Phoenix, AZ",
+        "doctor_description": "Pulmonologist focusing on lung diseases and respiratory therapy.",
+        "category": "Pulmonology",
+        "doctor_role": "Pulmonologist"
+    },
+    {
+        "doctor_name": "Laura Scott",
+        "doctor_email": "laura.scott@example.com",
+        "doctor_address": "909 Immunology St, Portland, OR",
+        "doctor_description": "Immunologist with expertise in allergies and autoimmune diseases.",
+        "category": "Immunology",
+        "doctor_role": "Immunologist"
+    },
+    {
+        "doctor_name": "Mark Nelson",
+        "doctor_email": "mark.nelson@example.com",
+        "doctor_address": "1010 Kidney Blvd, Las Vegas, NV",
+        "doctor_description": "Nephrologist focusing on kidney diseases and dialysis treatment.",
+        "category": "Nephrology",
+        "doctor_role": "Nephrologist"
+    },
+    {
+        "doctor_name": "Natalie Brooks",
+        "doctor_email": "natalie.brooks@example.com",
+        "doctor_address": "1111 Women's Health St, Chicago, IL",
+        "doctor_description": "Obstetrician-Gynecologist specializing in women's reproductive health.",
+        "category": "Obstetrics and Gynecology",
+        "doctor_role": "Obstetrician-Gynecologist"
+    },
+    {
+        "doctor_name": "Oscar Bennett",
+        "doctor_email": "oscar.bennett@example.com",
+        "doctor_address": "1212 Emergency Hub, Atlanta, GA",
+        "doctor_description": "Emergency Medicine Specialist focusing on critical care and trauma.",
+        "category": "Emergency Medicine",
+        "doctor_role": "Emergency Medicine Specialist"
+    }
+]

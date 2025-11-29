@@ -1,0 +1,107 @@
+[
+    {
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "address": "123 Main St, New York, NY",
+        "role": "Software Engineer",
+        "category": "Development"
+    },
+    {
+        "name": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "address": "456 Elm St, San Francisco, CA",
+        "role": "Software Engineer",
+        "category": "Development"
+    },
+    {
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "address": "789 Oak St, Los Angeles, CA",
+        "role": "Project Manager",
+        "category": "Management"
+    },
+    {
+        "name": "Bob Williams",
+        "email": "bob.williams@example.com",
+        "address": "101 Pine St, Chicago, IL",
+        "role": "Project Manager",
+        "category": "Management"
+    },
+    {
+        "name": "Charlie Brown",
+        "email": "charlie.brown@example.com",
+        "address": "202 Cedar St, Houston, TX",
+        "role": "Data Analyst",
+        "category": "Analytics"
+    },
+    {
+        "name": "David Wilson",
+        "email": "david.wilson@example.com",
+        "address": "303 Birch St, Seattle, WA",
+        "role": "Data Analyst",
+        "category": "Analytics"
+    },
+    {
+        "name": "Eve Adams",
+        "email": "eve.adams@example.com",
+        "address": "404 Maple St, Boston, MA",
+        "role": "Cybersecurity Specialist",
+        "category": "Security"
+    },
+    {
+        "name": "Frank Miller",
+        "email": "frank.miller@example.com",
+        "address": "505 Walnut St, Miami, FL",
+        "role": "Cybersecurity Specialist",
+        "category": "Security"
+    },
+    {
+        "name": "Grace Hall",
+        "email": "grace.hall@example.com",
+        "address": "606 Cherry St, Denver, CO",
+        "role": "System Administrator",
+        "category": "Infrastructure"
+    },
+    {
+        "name": "Henry Clark",
+        "email": "henry.clark@example.com",
+        "address": "707 Spruce St, Austin, TX",
+        "role": "System Administrator",
+        "category": "Infrastructure"
+    },
+    {
+        "name": "Ivy Green",
+        "email": "ivy.green@example.com",
+        "address": "808 Willow St, Phoenix, AZ",
+        "role": "Cloud Engineer",
+        "category": "Cloud Computing"
+    },
+    {
+        "name": "Jack Turner",
+        "email": "jack.turner@example.com",
+        "address": "909 Redwood St, Atlanta, GA",
+        "role": "Cloud Engineer",
+        "category": "Cloud Computing"
+    },
+    {
+        "name": "Kate Lewis",
+        "email": "kate.lewis@example.com",
+        "address": "1010 Cypress St, Portland, OR",
+        "role": "AI Engineer",
+        "category": "Artificial Intelligence"
+    },
+    {
+        "name": "Leo Martinez",
+        "email": "leo.martinez@example.com",
+        "address": "1111 Palm St, Philadelphia, PA",
+        "role": "AI Engineer",
+        "category": "Artificial Intelligence"
+    },
+    {
+        "name": "Mia Scott",
+        "email": "mia.scott@example.com",
+        "address": "1212 Fir St, San Diego, CA",
+        "role": "DevOps Engineer",
+        "category": "DevOps"
+    }
+]
